@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Care Reminder System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="logo">🌿 PlantCare</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#add">Add Plant</a>
+            <a href="#plants">My Plants</a>
+            <a href="#reminders">Reminders</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO PLANTCARE</p>
+            <h1>Make Your Plants<br>Happy and Healthy 🌱</h1>
+            <p>
+                Take care of your plants with smart watering
+                and fertilizer reminders.
+            </p>
+            <a href="#add" class="hero-btn">Get Started</a>
+        </div>
+        <div class="hero-image">🪴🌿</div>
+    </section>
+
+    <!-- Statistics -->
+    <section class="stats container">
+        <div class="stat-card">
+            <span>🪴</span>
+            <h2 id="totalPlants">0</h2>
+            <p>Total Plants</p>
+        </div>
+        <div class="stat-card">
+            <span>💧</span>
+            <h2 id="waterCount">0</h2>
+            <p>Watering Due</p>
+        </div>
+        <div class="stat-card">
+            <span>🌻</span>
+            <h2 id="fertilizerCount">0</h2>
+            <p>Fertilizer Due</p>
+        </div>
+    </section>
+
+    <!-- Add Plant Form -->
+    <section class="container section" id="add">
+        <div class="section-heading">
+            <p>GROW YOUR GARDEN</p>
+            <h2>🌱 Add New Plant</h2>
+        </div>
+
+        <form id="plantForm" class="plant-form">
+
+            <label>Plant Name</label>
+            <input type="text" id="plantName"
+                   placeholder="Enter plant name" required>
+
+            <label>Plant Type</label>
+            <input type="text" id="plantType"
+                   placeholder="Indoor / Outdoor / Flower" required>
+
+            <label>Watering Frequency (days)</label>
+            <input type="number" id="waterFrequency"
+                   min="1" placeholder="Example: 3" required>
+
+            <label>Last Watered Date</label>
+            <input type="date" id="lastWatered" required>
+
+            <label>Fertilizer Frequency (days)</label>
+            <input type="number" id="fertilizerFrequency"
+                   min="1" value="30" required>
+
+            <label>Last Fertilized Date</label>
+            <input type="date" id="lastFertilized" required>
+
+            <button type="submit" class="primary-btn">
+                + Add Plant
+            </button>
+        </form>
+    </section>
+
+    <!-- My Plants -->
+    <section class="container section" id="plants">
+        <div class="section-heading">
+            <p>YOUR GREEN COLLECTION</p>
+            <h2>🪴 My Plants</h2>
+        </div>
+
+        <input type="search" id="searchPlant"
+               class="search-box"
+               placeholder="🔍 Search your plants...">
+
+        <div id="plantList" class="plant-grid"></div>
+    </section>
+
+    <!-- Reminders -->
+    <section class="container section" id="reminders">
+        <div class="section-heading">
+            <p>NEVER MISS PLANT CARE</p>
+            <h2>🔔 Plant Care Reminders</h2>
+        </div>
+
+        <div class="reminder-grid">
+            <div class="reminder-card">
+                <h3>💧 Watering Reminder</h3>
+                <div id="wateringReminders">
+                    No reminders available.
+                </div>
+            </div>
+
+            <div class="reminder-card">
+                <h3>🌻 Fertilizer Reminder</h3>
+                <div id="fertilizerReminders">
+                    No reminders available.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>🌿 PlantCare Reminder System</h2>
+        <p>Grow Green, Live Clean!</p>
+        <p>© 2026 Plant Care Reminder System</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
